@@ -1,5 +1,20 @@
 # Atv-Grannt
-Exercício da aula de Gestão Ágil de Projetos de Software (Gráfico de Grannt)
+#Exercício da aula de Gestão Ágil de Projetos de Software (Gráfico de Grannt)
+Crie Gráfico de Gantt
+Estudo de Caso: Construção de uma Casa
+Você é o gerente de projeto de uma pequena empresa de construção e recebeu a tarefa de supervisionar a
+construção de uma casa unifamiliar. A construção deve ser concluída em seis meses, e o cliente tem requisitos
+específicos quanto ao prazo. Para garantir o sucesso do projeto, você precisará planejar e monitorar todas as
+atividades envolvidas.
+O Gráfico de Gantt será a ferramenta fundamental para ajudá-lo a visualizar o cronograma e as dependências
+das tarefas ao longo do tempo.
+O projeto envolve várias etapas, começando com o planejamento e aprovações, que incluirão a preparação de
+desenhos arquitetônicos, obtenção de aprovações necessárias e a criação do plano de construção. Essa fase
+inicial durará 20 dias e será a base para todo o restante do projeto. Em seguida, será realizada a preparação do
+terreno, que consistirá na limpeza e nivelamento do terreno para a construção. Essa tarefa levará 10 dias e só
+poderá começar após a conclusão do planejamento e das aprovações.
+Após a preparação do terreno, a equipe iniciará a construção da fundação da casa.
+
 
 ```mermaid
 gantt
